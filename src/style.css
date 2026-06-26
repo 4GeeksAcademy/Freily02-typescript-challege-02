@@ -1,1 +1,50 @@
 @import "tailwindcss";
+
+:root {
+	--apple-green: #8ec63f;
+	--apple-purple: #5a5b9f;
+}
+
+.ticket-shape {
+	position: relative;
+	background: #ffffff;
+	overflow: visible;
+}
+
+.ticket-shape::before,
+.ticket-shape::after {
+	content: "";
+	position: absolute;
+	top: 50%;
+	width: 26px;
+	height: 26px;
+	border-radius: 9999px;
+	background: #f9fafb;
+	transform: translateY(-50%);
+	border: 1px solid #e5e7eb;
+}
+
+.ticket-shape::before {
+	left: -13px;
+}
+
+.ticket-shape::after {
+	right: -13px;
+}
+
+.schedule-btn {
+	border: none;
+	border-radius: 9999px;
+	padding: 0.5rem 1rem;
+	background: var(--apple-purple);
+	color: #ffffff;
+	font-size: 0.875rem;
+	font-weight: 700;
+	line-height: 1;
+	transition: transform 0.15s ease, filter 0.15s ease;
+}
+
+.schedule-btn:hover {
+	filter: brightness(0.92);
+	transform: translateY(-1px);
+}

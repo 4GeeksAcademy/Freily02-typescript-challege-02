@@ -1,111 +1,113 @@
-# Hola Mundo con Typescript
+# Hello World with Typescript
 
 <!-- hide -->
-> Por [@ehiber](https://github.com/ehiber) y contribuidores de [4Geeks Academy](https://4geeksacademy.com/)
+> By [@ehiber](https://github.com/ehiber) and contributors at [4Geeks Academy](https://4geeksacademy.com/)
 
 [![build by developers](https://img.shields.io/badge/build_by-Developers-blue)](https://4geeks.com)
 [![twitter](https://img.shields.io/twitter/follow/4geeksacademy?style=social&logo=twitter)](https://twitter.com/4geeksacademy)
 
-*These instructions are available in [english](./README.md).*
+*These instructions are available in [English](./README.md).*
 <!-- endhide -->
 
-Empieza a programar un sitio con TypeScript/HTML/CSS en 30 segundos abriendo esta plantilla con [One-Click Coding](https://s.4geeks.com/start?repo=https://github.com/4GeeksAcademy/typescript-hello) de 4Geeks o en tu computadora local.
+Start coding a TypeScript/HTML/CSS website in 30 seconds by opening this template using 4Geeks' [One-Click Coding](https://s.4geeks.com/start?repo=https://github.com/4GeeksAcademy/typescript-hello) or locally on your computer.
 
-## Antes de empezar
+## Before you begin
 
-Instala los paquetes escribiendo:
+Install the packages by typing:
 
 ```bash
 npm install
 ```
 
-## Como ejecuto mi sitio para ver cambios en vivo?
+## How do I run my website to see live changes?
 
-Escribe en la linea de comandos:
-
-```bash
-npm run start
-```
-
-Luego abre la URL local en el navegador (normalmente `http://localhost:5173`).
-
-## Como ejecuto esto en GitHub Codespaces?
-
-Usa el mismo servidor de desarrollo:
+Type on the command line:
 
 ```bash
 npm run start
 ```
 
-Vite esta configurado para escuchar en `0.0.0.0`, asi que Codespaces puede detectar y redirigir automaticamente el puerto `5173`.
+Then open your local URL in the browser (usually `http://localhost:5173`).
 
-## Como ejecuto solo la validacion de TypeScript?
+## How do I run this in GitHub Codespaces?
 
-Usa este comando para validar solo TypeScript sin iniciar Vite:
+Run the same development server:
+
+```bash
+npm run start
+```
+
+Vite is configured to listen on `0.0.0.0`, so Codespaces can detect and forward port `5173` automatically.
+
+## How do I run only the TypeScript check?
+
+Use this command to validate only TypeScript without starting Vite:
 
 ```bash
 npm run typecheck
 ```
 
-## Como ejecuto `main.ts` desde la terminal?
+## How do I run `main.ts` from the terminal?
 
-Si quieres ejecutar `./src/main.ts` directamente y ver la salida de `console.log` en la terminal, usa:
+If you want to execute `./src/main.ts` directly and see `console.log` output in the terminal, run:
 
 ```bash
 npm run console
 ```
 
-Este comando ya viene conectado por defecto a `./src/main.ts`.
+This command is already wired to `./src/main.ts`.
 
-## Donde escribo mi codigo?
+## Where do I write my code?
 
-Depende del lenguaje:
+It depends on the language:
 
-- `./src/main.ts` para la logica en TypeScript.
-- `./src/style.css` para estilos (Tailwind CSS v4 ya viene importado).
-- `./index.html` para el HTML base.
+- `./src/main.ts` for TypeScript logic.
+- `./src/style.css` for styles (Tailwind CSS v4 is already imported).
+- `./index.html` for the HTML shell.
 
-Puedes agregar mas archivos cuando quieras, solo asegúrate de importarlos desde `main.ts`.
+You can add more files as needed, just make sure to import them from `main.ts`.
 
-Nota: si puedes ver la tarjeta de "Hello Rigo" y el mensaje "If you can see this, Tailwind is working.", entonces Tailwind esta configurado correctamente.
+Note: if you can see the "Hello Rigo" card and the message "If you can see this, Tailwind is working.", Tailwind is configured correctly.
 
-## Solucion de problemas
+## Troubleshooting
 
-### No veo mis cambios...
+### I don't see my changes...
 
-Cada vez que cambias cualquier archivo dentro de `./src`, el sitio se refresca automaticamente (hot reload).
+Every time you change any file inside `./src`, the website refreshes automatically (hot reload).
 
-Si aun no ves cambios, recarga limpiando cache:
+If changes still don't appear, refresh clearing cache:
 
 - Mac: `Cmd + Shift + R`
 - Windows/Linux: `Ctrl + Shift + R`
 
-## Como incluyo mas imagenes en mi proyecto?
+## How do I include more images in my project?
 
-Agregalas dentro de `./public` y referencialas en HTML con `/nombre-imagen.ext`.
+Add them inside `./public` and reference them in HTML using `/your-image-name.ext`.
 
-Ejemplo:
+Example:
 
 ```html
 <img src="/rigo-baby.jpg" alt="Rigo" />
 ```
 
-## Como incluyo mas archivos TypeScript?
+## How do I include more TypeScript files?
 
-Agrega archivos en `./src` e importalos desde `main.ts`.
+Add files into `./src` and import them from `main.ts`.
 
-Ejemplo:
+Example:
 
 ```ts
 import { myVar } from "./file2";
 ```
 
-## Como publico el sitio?
+## How do I publish the website?
 
-Este boilerplate es compatible con Vercel en un solo paso.
+This boilerplate is compatible with Vercel in one step.
 
-## Contribuidores
+<!-- hide -->
+## Contributors
 
-Esta plantilla fue creada como parte del [Coding Bootcamp de 4Geeks Academy](https://4geeksacademy.com/us/coding-bootcamp) por [ehiber](https://github.com/ehiber) y otros contribuidores. Conoce mas sobre nuestro [AI Engineering Course](https://4geeksacademy.com/us/coding-bootcamps/ai-engineering), [Full Stack Developer Course](https://4geeksacademy.com/us/coding-bootcamps/part-time-full-stack-developer), y [Data Science Bootcamp](https://4geeksacademy.com/us/coding-bootcamps/datascience-machine-learning).
+This template was built as part of the [4Geeks Academy Coding Bootcamp](https://4geeksacademy.com/us/coding-bootcamp) by [ehiber](https://github.com/ehiber) and contributors. Find out more about our [AI Engineering Course](https://4geeksacademy.com/us/coding-bootcamps/ai-engineering), [Full Stack Developer Course](https://4geeksacademy.com/us/coding-bootcamps/part-time-full-stack-developer), and [Data Science Bootcamp](https://4geeksacademy.com/us/coding-bootcamps/datascience-machine-learning).
 
-Puedes encontrar otras plantillas y recursos como este en la [pagina de GitHub de la escuela](https://github.com/4geeksacademy/).
+You can find other templates and resources like this at the [school's GitHub page](https://github.com/4geeksacademy/).
+<!-- endhide -->
